@@ -1,0 +1,17 @@
+"lang"
+{
+	"Language"		"Russian"
+	"Tokens"
+	{
+		"MenuButton_Return"		"Назад"
+		"MenuButton_setting"	"Настройки"
+		"MenuDropDown_Dota2Setting"	"Настройки Dota2"
+		"MenuButton_mail"		"Почта"
+		"MenuButton_store"		"Магазин"
+		"MenuButton_draw"	"Розыгрыш"
+		"MenuButton_activity"	"Активность"
+		"MenuButton_rank"	"Рейтинг"
+		"MenuButton_handbook"	"Справочник"
+	}
+}
+

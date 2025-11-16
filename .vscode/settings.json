@@ -1,0 +1,40 @@
+{
+	"less.lint.validProperties": [
+		"wash-color",
+		"saturation",
+		"brightness",
+		"tooltip-position",
+		"horizontal-align",
+		"flow-children",
+		"opacity-mask",
+		"tooltip-body-position",
+		"pre-transform-scale2d",
+		"blur",
+		"x",
+		"y",
+		"sound",
+		"sound-out",
+		"contrast",
+		"world-blur",
+		"background-blur",
+		"opacity-brush",
+		"border-brush",
+		"background-img-opacity",
+		"ui-scale",
+		"ui-scale-x",
+		"ui-scale-y",
+		"opacity-mask-scale",
+		"animation-timing-function",
+		"img-shadow",
+		"pre-transform-rotate2d",
+	],
+	"json.schemas": [
+		{
+			"fileMatch": [
+				"package.json"
+			],
+			"url": ".vscode/package.schema.json"
+		}
+	],
+	"dota2-tools.A5.localization_path": "${content}/localization"
+}

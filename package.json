@@ -1,0 +1,103 @@
+{
+	"name": "solid_template",
+	"encryption": {
+		"debug": true,
+		"key": "BBCE42566A421B37F356712D90E5E142"
+	},
+	"panorama": {
+		"Hud": [
+			"hud_demo",
+			"hud_main",
+			"hud_menu_bar"
+		],
+		"CustomLoadingScreen": "custom_loading_screen",
+		"FlyoutScoreboard": [],
+		"Tooltip": [],
+		"ContextMenu": [],
+		"Polyfill": [
+			"timers.js",
+			"console.js",
+			"index.ts",
+			"enums.ts",
+			"localization.ts"
+		],
+		"ManifestScripts": [
+			"request.js",
+			"click.js",
+			"init.js",
+			"red_point.js",
+			"netdata.js"
+		],
+		"kv": [
+			"UnitsKv",
+			"ItemsKv",
+			"HeroesKv",
+			"AbilitiesKv"
+		]
+	},
+	"scripts": {
+		"generate:precache": "node ./node_scripts/generate-precache.js",
+		"generate:config": "node ./node_scripts/generate-tsconfig.js",
+		"generate:properties": "node ./node_scripts/generate-properties.js",
+		"build:polyfill": "ts-node rollup/build-polyfill.ts",
+		"dev:solid": "ts-node -r ./rollup/build-write-file.ts ./rollup/build.ts --watch",
+		"dev:vscripts": "npm run generate:precache && node ./node_scripts/watch-vscripts.js",
+		"dev:vscripts:basic": "node ./node_scripts/build-vscripts.js --watch",
+		"dev": "node -e \"console.log('Используйте dev-start.bat или dev-start.ps1 для запуска двух терминалов')\"",
+		"encrypt:vscripts": "node ./node_scripts/encrypt-custom-game.js",
+		"clean:images": "node ./node_scripts/clean-images.js",
+		"copy:dota": "node ./node_scripts/copy-to-dota.js"
+	},
+	"dependencies": {
+		"@babel/core": "^7.27.1",
+		"@babel/plugin-transform-typescript": "^7.27.1",
+		"@babel/preset-env": "^7.27.2",
+		"@babel/preset-typescript": "^7.27.1",
+		"@babel/types": "^7.27.1",
+		"@bigciba/babel-plugin-jsx-panorama-expressions": "^0.3.3",
+		"@bigciba/babel-preset-solid-panorama": "^0.1.5",
+		"@bigciba/solid-panorama-runtime": "^0.6.8",
+		"@moddota/dota-lua-types": "^4.36.0",
+		"@moddota/panorama-types": "^1.38.1",
+		"@rollup/plugin-alias": "^4.0.4",
+		"@rollup/plugin-babel": "^6.0.4",
+		"@rollup/plugin-commonjs": "^23.0.7",
+		"@rollup/plugin-node-resolve": "^15.3.1",
+		"@rollup/plugin-replace": "^5.0.7",
+		"@rollup/plugin-typescript": "^10.0.1",
+		"@rollup/plugin-url": "^8.0.2",
+		"@types/babel__core": "^7.20.5",
+		"@types/cli-color": "^2.0.6",
+		"@types/fs-extra": "^9.0.13",
+		"@types/less": "^3.0.8",
+		"@types/node": "^18.19.100",
+		"babel-plugin-macros": "^3.1.0",
+		"chokidar": "^3.6.0",
+		"classnames": "^2.5.1",
+		"cli-color": "^2.0.4",
+		"fs-extra": "^11.3.0",
+		"glob": "^11.0.3",
+		"less": "^4.3.0",
+		"luamin": "1.0.4",
+		"luaparse": "0.3.1",
+		"micromatch": "^4.0.8",
+		"npm-run-all": "^4.1.5",
+		"picomatch": "^2.3.1",
+		"rollup": "^3.29.5",
+		"solid-js": "^1.9.6",
+		"solid-panorama-all-in-jsx": "^0.3.9",
+		"solid-panorama-polyfill": "^0.1.9",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.8.3",
+		"typescript-to-lua": "^1.31.0"
+	},
+	"prettier": {
+		"printWidth": 200,
+		"tabWidth": 4,
+		"useTabs": true,
+		"semi": true,
+		"singleQuote": true,
+		"arrowParens": "always",
+		"proseWrap": "never"
+	}
+}
